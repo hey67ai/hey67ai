@@ -10,7 +10,7 @@
 I build tools for problems I run into, from flaky APIs to messy to-do lists.  
 I’m exploring how AI agents can help me build and test small apps.
 
-[Website](https://6pmlab.pages.dev/) &nbsp;·&nbsp; [X](https://x.com/67ailab) &nbsp;·&nbsp; [Notes](https://6pmlab.pages.dev/#notes)
+[Website](https://67ailab.pages.dev/) &nbsp;·&nbsp; [X](https://x.com/67ailab) &nbsp;·&nbsp; [Notes](https://67ailab.pages.dev/#notes)
 
 ### Things I’ve built
 
@@ -24,4 +24,4 @@ I’m exploring how AI agents can help me build and test small apps.
 
 ### Notes & experiments
 
-<a href="https://6pmlab.pages.dev/writing" title="置顶推文超了 92 个字符"><picture><source media="(max-width: 1080px)" srcset="./note-writing-sm.svg"><img width="32%" src="./note-writing.svg" alt="置顶推文超了 92 个字符"></picture></a> <a href="https://6pmlab.pages.dev/english" title="英语母语思维 · 29 讲笔记"><picture><source media="(max-width: 1080px)" srcset="./note-english-sm.svg"><img width="32%" src="./note-english.svg" alt="英语母语思维 · 29 讲笔记"></picture></a> <a href="https://6pmlab.pages.dev/usage" title="26 个容易混淆的英语用法"><picture><source media="(max-width: 1080px)" srcset="./note-usage-sm.svg"><img width="32%" src="./note-usage.svg" alt="26 个容易混淆的英语用法"></picture></a>
+<a href="https://67ailab.pages.dev/writing" title="置顶推文超了 92 个字符"><picture><source media="(max-width: 1080px)" srcset="./note-writing-sm.svg"><img width="32%" src="./note-writing.svg" alt="置顶推文超了 92 个字符"></picture></a> <a href="https://67ailab.pages.dev/english" title="英语母语思维 · 29 讲笔记"><picture><source media="(max-width: 1080px)" srcset="./note-english-sm.svg"><img width="32%" src="./note-english.svg" alt="英语母语思维 · 29 讲笔记"></picture></a> <a href="https://67ailab.pages.dev/usage" title="26 个容易混淆的英语用法"><picture><source media="(max-width: 1080px)" srcset="./note-usage-sm.svg"><img width="32%" src="./note-usage.svg" alt="26 个容易混淆的英语用法"></picture></a>
