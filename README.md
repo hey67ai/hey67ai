@@ -2,15 +2,15 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./cover-dark-sm.png">
   <source media="(prefers-color-scheme: dark)" srcset="./cover-dark.png">
   <source media="(max-width: 600px)" srcset="./cover-light-sm.png">
-  <img width="100%" src="./cover-light.png" alt="6PM Lab — Tools I build. Notes I share.">
+  <img width="100%" src="./cover-light.png" alt="67ailab — Build what you imagine.">
 </picture>
 
-## Hi, I’m Liang 👋
+## Hi, I’m 67ailab 👋
 
 I build tools for problems I run into, from flaky APIs to messy to-do lists.  
 I’m exploring how AI agents can help me build and test small apps.
 
-[Website](https://6pmlab.pages.dev/) &nbsp;·&nbsp; [X / @6pmlab](https://x.com/6pmlab) &nbsp;·&nbsp; [Notes](https://6pmlab.pages.dev/#notes)
+[Website](https://6pmlab.pages.dev/) &nbsp;·&nbsp; [X](https://x.com/67ailab) &nbsp;·&nbsp; [Notes](https://6pmlab.pages.dev/#notes)
 
 ### Things I’ve built
 
