@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 176" font-family="system-ui, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" fill="#26221d"><rect width="210" height="176" rx="14" fill="#ffdfb1"/><g fill="none" transform="translate(1.5 3) scale(.575)"><g stroke="#22221f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-9 170 100)"><rect x="115" y="35" width="119" height="143" rx="8" fill="#ff763d"/><rect x="108" y="28" width="119" height="143" rx="8" fill="#fffaf1"/>
+<path d="M130 57H197M130 81H199M130 105H170M130 129H200M130 149H165" stroke-width="5"/>
+<ellipse cx="152" cy="105" rx="36" ry="15" stroke="#ed5026" stroke-width="4"/>
+<path d="M185 102l10 9 21-25" stroke="#ed5026" stroke-width="5"/>
+</g>
+<g transform="translate(254 49) rotate(37)"><rect x="-12" y="-22" width="25" height="108" rx="5" fill="#ff7744"/><path d="M-12 5H13V85L1 111L-12 85Z" fill="#ffae24"/><path d="M-11 83H12L1 111Z" fill="#ffebc4"/><path d="M-3 101H5L1 111Z" fill="#222"/><path d="M-12-7H13V5H-12Z" fill="#fff8e8"/><path d="M0 9V80" stroke-width="2.6"/></g>
+<path d="M78 73l-13-9m25-1-6-15m-12 40-15-1"/>
+</g><path transform="translate(283 112) scale(1.2)" d="M0-16Q1-1 13 0Q1 2 0 16Q-2 1-13 0Q-2-1 0-16" fill="#252420"/><path transform="translate(263 136) scale(0.55)" d="M0-16Q1-1 13 0Q1 2 0 16Q-2 1-13 0Q-2-1 0-16" fill="#252420"/><path transform="translate(82 150) scale(0.83)" d="M0-16Q1-1 13 0Q1 2 0 16Q-2 1-13 0Q-2-1 0-16" fill="#ef6329"/></g>
+ <text x="105" y="150" text-anchor="middle" font-weight="600" font-size="25">用法辨析</text></svg>

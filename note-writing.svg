@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 166" font-family="system-ui, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" fill="#26221d"><rect width="420" height="166" rx="14" fill="#dedafa"/><g fill="none" transform="translate(196 19) scale(.63)"><g stroke="#22221f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-7 177 100)">
+<rect x="90" y="55" width="176" height="108" rx="11" fill="#292623"/><rect x="84" y="47" width="176" height="108" rx="11" fill="#fffaf0"/>
+<path d="M84 72H260"/><g fill="#27241f" stroke="none"><circle cx="99" cy="60" r="4"/><circle cx="111" cy="60" r="4"/><circle cx="123" cy="60" r="4"/></g>
+<path d="M105 96H164M105 113H198M105 131H175" stroke-width="6"/>
+</g>
+<g transform="translate(196 43) rotate(6)"><path d="M0 8Q0 0 10 0H83Q94 0 94 10V46Q94 57 83 57H36L17 73V57H10Q0 57 0 47Z" fill="#ff6832"/><text x="46" y="40" text-anchor="middle" font-size="31" font-family="Arial" font-weight="bold" fill="#221f1b" stroke="none">−92</text></g>
+<path d="M209 117l57 24-22 8 13 23-13 7-13-24-17 17Z" fill="#252421" stroke="#fffaf1" stroke-width="3"/>
+</g><path transform="translate(69 50) scale(1.35)" d="M0-16Q1-1 13 0Q1 2 0 16Q-2 1-13 0Q-2-1 0-16" fill="#252420"/><path transform="translate(52 69) scale(0.58)" d="M0-16Q1-1 13 0Q1 2 0 16Q-2 1-13 0Q-2-1 0-16" fill="#252420"/><path transform="translate(284 128) scale(0.86)" d="M0-16Q1-1 13 0Q1 2 0 16Q-2 1-13 0Q-2-1 0-16" fill="#8660cf"/></g>
+ <path d="M379 34l13-13m-13 0h13v13" fill="none" stroke="#26221d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="26" y="40" fill="#514d47" font-size="18" font-weight="500">AI 实践</text>
+ <text x="25" y="88" font-weight="650" font-size="25">置顶推文<tspan x="25" y="123">超了 92 个字符</tspan></text></svg>

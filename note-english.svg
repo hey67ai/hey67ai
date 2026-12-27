@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 166" font-family="system-ui, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" fill="#26221d"><rect width="420" height="166" rx="14" fill="#cde6db"/><g fill="none" transform="translate(196 19) scale(.63)"><g stroke="#22221f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-9 180 110)">
+<path d="M86 57Q127 42 179 61Q237 42 275 56V160Q224 146 183 167Q127 146 86 159Z" fill="#247760"/>
+<path d="M92 49Q145 38 181 60Q226 37 268 48V151Q224 140 181 160Q143 141 92 151Z" fill="#ffdf9c"/>
+<path d="M99 43Q142 34 181 60Q216 36 262 43V144Q220 130 181 154Q141 130 99 144Z" fill="#fff9e9"/>
+<path d="M181 61V152M115 110q24-3 48 6m-48 8q23-3 38 3m44-48q17-9 42-10m-42 23q23-11 48-10m-48 23q21-9 42-9m-42 23q13-6 26-6" stroke-width="3.3"/>
+<text x="116" y="94" fill="#25221f" stroke="none" font-family="Georgia,serif" font-weight="bold" font-size="36">Aa</text>
+<path d="M221 41Q231 38 244 39V75L232 67L221 79Z" fill="#ff6029" stroke-width="3"/>
+</g>
+<path d="M66 75l-15-5m26-9L67 47m18 6-4-15" stroke-width="3.7"/>
+</g><path transform="translate(285 65) scale(1.3)" d="M0-16Q1-1 13 0Q1 2 0 16Q-2 1-13 0Q-2-1 0-16" fill="#252420"/><path transform="translate(302 84) scale(0.6)" d="M0-16Q1-1 13 0Q1 2 0 16Q-2 1-13 0Q-2-1 0-16" fill="#252420"/><path transform="translate(68 152) scale(1)" d="M0-16Q1-1 13 0Q1 2 0 16Q-2 1-13 0Q-2-1 0-16" fill="#ed6527"/></g>
+ <path d="M379 34l13-13m-13 0h13v13" fill="none" stroke="#26221d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="26" y="40" fill="#514d47" font-size="18" font-weight="500">英语学习</text>
+ <text x="25" y="88" font-weight="650" font-size="25">英语母语思维<tspan x="25" y="123">29 讲学习笔记</tspan></text></svg>
