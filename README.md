@@ -14,13 +14,13 @@ I’m exploring how AI agents can help me build and test small apps.
 
 ### Things I’ve built
 
-<img src="./drun.svg" width="28" height="28" align="middle" alt=""> &nbsp; **[Drun](https://github.com/Devliang24/drun)** &nbsp; Run API tests written in YAML locally or in CI. [Sample report ↗](https://github.com/Devliang24/drun/blob/main/examples/report.png)
+<img src="./drun.svg" width="28" height="28" align="middle" alt=""> &nbsp; **[Drun](https://github.com/hey67ailab/drun)** &nbsp; Run API tests written in YAML locally or in CI. [Sample report ↗](https://github.com/hey67ailab/drun/blob/main/examples/report.png)
 
-<img src="./mockmind.svg" width="28" height="28" align="middle" alt=""> &nbsp; **[MockMind](https://github.com/Devliang24/mockmind)** &nbsp; Simulate LLM responses and rate limits locally. [429 example ↗](https://github.com/Devliang24/mockmind#错误模拟)
+<img src="./mockmind.svg" width="28" height="28" align="middle" alt=""> &nbsp; **[MockMind](https://github.com/hey67ailab/mockmind)** &nbsp; Simulate LLM responses and rate limits locally. [429 example ↗](https://github.com/hey67ailab/mockmind#错误模拟)
 
-<img src="./fanqietodo.svg" width="28" height="28" align="middle" alt=""> &nbsp; **[Fanqie Todo](https://github.com/Devliang24/fanqietodo)** &nbsp; Turn one sentence into tasks and subtasks on macOS.
+<img src="./fanqietodo.svg" width="28" height="28" align="middle" alt=""> &nbsp; **[Fanqie Todo](https://github.com/hey67ailab/fanqietodo)** &nbsp; Turn one sentence into tasks and subtasks on macOS.
 
-<img src="./image-studio.svg" width="28" height="28" align="middle" alt=""> &nbsp; **[Image Studio](https://github.com/Devliang24/image-studio)** &nbsp; Generate and refine images with an AI agent.
+<img src="./image-studio.svg" width="28" height="28" align="middle" alt=""> &nbsp; **[Image Studio](https://github.com/hey67ailab/image-studio)** &nbsp; Generate and refine images with an AI agent.
 
 ### Notes & experiments
 
